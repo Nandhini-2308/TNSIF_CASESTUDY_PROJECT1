@@ -249,7 +249,7 @@ public class OnlineShopping {
                     Payment payment = new Payment(order, totalAmount, mode);
                     payment.processPayment();
                     paymentService.addPayment(payment);
-                    System.out.println("✅ Payment processed successfully: " + payment);
+                    System.out.println("Payment processed successfully: " + payment);
 
                     // --- Shipment Creation ---
                     System.out.print("Enter delivery address: ");
@@ -257,7 +257,7 @@ public class OnlineShopping {
                     Shipment shipment = new Shipment(order, shipAddr);
                     shipment.shipOrder();
                     shipmentService.addShipment(shipment);
-                    System.out.println("🚚 Shipment created successfully: " + shipment);
+                    System.out.println("Shipment created successfully: " + shipment);
                     // -----------------------
 
                     break;
@@ -267,7 +267,7 @@ public class OnlineShopping {
                     int ccid = readInt(sc);
                     Customer customer = customerService.findById(ccid);
                     if (customer == null) {
-                        System.out.println("❌ Customer not found!");
+                        System.out.println("Customer not found!");
                         break;
                     }
                     System.out.println("\nMy Orders:");
@@ -286,7 +286,7 @@ public class OnlineShopping {
                     int shipCid = readInt(sc);
                     Customer shipCustomer = customerService.findById(shipCid);
                     if (shipCustomer == null) {
-                        System.out.println("❌ Customer not found!");
+                        System.out.println("Customer not found!");
                         break;
                     }
 
